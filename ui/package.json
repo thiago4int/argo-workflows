@@ -40,7 +40,7 @@
         "swagger-ui-react": "^5.36.0"
     },
     "devDependencies": {
-        "@babel/core": "^7.29.13",
+        "@babel/core": "^7.29.16",
         "@babel/preset-env": "^8.1.4",
         "@fortawesome/fontawesome-free": "^7.3.1",
         "@types/chart.js": "^4.0.1",
