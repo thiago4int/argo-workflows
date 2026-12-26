@@ -9492,10 +9492,10 @@ react-autocomplete@1.8.1:
     dom-scroll-into-view "1.0.1"
     prop-types "^15.5.10"
 
-react-chartjs-2@^6.0.0:
-  version "6.0.0"
-  resolved "https://registry.yarnpkg.com/react-chartjs-2/-/react-chartjs-2-6.0.0.tgz#60932eca90e4d02dd4590623768d55db5e7af247"
-  integrity sha512-+kQd5ekL8DP1HVooZrJW7e4ZpNx7O3jxERv8+qg9XSExClt0sC/38MP0YdR3YIXjVeLQtAOlnlBXliYzT+MGUQ==
+react-chartjs-2@^6.0.2:
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/react-chartjs-2/-/react-chartjs-2-6.0.2.tgz#bc02f9caf3dc8af1ef326d02b0073e2e3560e98e"
+  integrity sha512-kxOKK37g5vgnkNe5lVwiRAVz5c1bs4uM8uYKy2FcaEYpN9wDktzFmdprd1ITmQmK++YFpB7IrWXjhVfMSSXfYA==
 
 react-copy-to-clipboard@5.1.1:
   version "5.1.1"
